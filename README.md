@@ -13,13 +13,12 @@ https://gs-snowboar58.sakura.ne.jp/golf2/login.php
 
 ## ④アプリのログイン用IDまたはPassword（ある場合）
 - 管理者
-   ・ID:test10 （PW：test10）
+   ・ID:test1 
+   ・PW:test1
 
 - 一般ユーザー
-   ・ID:test10 
-      （PW:test10）
    ・ID:test30 
-      （PW:test30）
+   ・PW:test30
 
 ## ⑤工夫した点・こだわった点
 - 実際にスコア管理ができそうなところまで、機能と見せ方を追加してみました。
