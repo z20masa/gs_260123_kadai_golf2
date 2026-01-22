@@ -23,10 +23,10 @@ function db_conn(){
 
     // //⭐️本番環境
     try {
-         $db_name = 'gs-snowboar58_golf_round_03';       //（入力）データベース名
-         $db_id   = 'gs-snowboar58_golf_round_03';      //（入力）ユーザー名(さくらサーバはDB名と同一)
-         $db_pw   = '_qwerty2020';      //（入力）パスワード
-         $db_host = 'mysql3112.db.sakura.ne.jp';      //（入力）サーバー名 mysqlXXXX.db.sakura.ne.jp'
+         $db_name = '';       //（入力）データベース名
+         $db_id   = '';      //（入力）ユーザー名(さくらサーバはDB名と同一)
+         $db_pw   = '';      //（入力）パスワード
+         $db_host = '';      //（入力）サーバー名 mysqlXXXX.db.sakura.ne.jp'
          $pdo = new PDO('mysql:dbname=' . $db_name . ';charset=utf8;host=' . $db_host, $db_id, $db_pw);
          return $pdo;
         } catch (PDOException $e) {
