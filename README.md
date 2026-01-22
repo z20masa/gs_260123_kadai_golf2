@@ -16,8 +16,10 @@ https://gs-snowboar58.sakura.ne.jp/golf2/login.php
    ・ID:test10 （PW：test10）
 
 - 一般ユーザー
-   ・ID:test10 （PW:test10）
-   ・ID:test30 （PW:rest30）
+   ・ID:test10 
+      （PW:test10）
+   ・ID:test30 
+      （PW:test30）
 
 ## ⑤工夫した点・こだわった点
 - 実際にスコア管理ができそうなところまで、機能と見せ方を追加してみました。
